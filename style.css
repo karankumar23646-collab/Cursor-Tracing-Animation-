@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  background: #020617;
+  overflow: hidden;
+}
+
+.trail {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.3s, transform 0.3s;
+}
